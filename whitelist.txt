@@ -2,3 +2,5 @@
 # Pro Zeile ein Minecraft-Name (Gross- und Kleinschreibung egal).
 # Zeilen mit # davor sind Kommentare.
 OnlyPik4chu
+Galaxian2miner
+Gurek707
