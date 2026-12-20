@@ -1,7 +1,7 @@
 # Zugangsliste fuer die Pikachu Mod.
 # Pro Zeile ein Minecraft-Name (Gross- und Kleinschreibung egal).
 # Zeilen mit # davor sind Kommentare.
-OnlyPik4ch
+OnlyPik4chu
 Galaxian2miner
 Gurke707
 yCrystell
