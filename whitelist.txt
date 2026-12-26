@@ -1,6 +1,8 @@
 # Zugangsliste fuer die Pikachu Mod.
 # Pro Zeile ein Minecraft-Name (Gross- und Kleinschreibung egal).
 # Zeilen mit # davor sind Kommentare.
+# Adresse vom Online-Dienst, bitte stehen lassen:
+# cosmetics: https://online.pikachu-mod.workers.dev
 Galaxian2miner
 Gurke707
 yCrystell
