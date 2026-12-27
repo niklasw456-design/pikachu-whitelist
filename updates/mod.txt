@@ -1,13 +1,13 @@
-U58n0LQgsNvEjMBA+V+ty8Lyz6Ga37rQ71lpBJeDEsfew3YhtNPNQnDK4e69+ZTkOj3rWbdXMIwiuomZxXtlBA==
+a1lgwISGcCwf9ubg1SEen2xpWsY0BvhOfeB9wG/4rrjEZQ8e4PHH6RiD8Fd0eIQIL17T+7klGyK/6r8UZn0mDw==
 {
- "version": "2.50.0",
+ "version": "2.52.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.50.0.jar",
- "size": 9651477,
- "sha256": "e40a6b8965f071bf78d0de78b72fc17c3259781365c773a49f0e6699b7a1793d",
+ "file": "PikachuMod-2.52.0.jar",
+ "size": 9682630,
+ "sha256": "a21d0413c59848d8a8f0f5c31bcbc1bfce41b33a5eb0088506f2e7cd4591f482",
  "notes": [
-  "White and Gold Onyx Set, new Onyx elytra and bandana",
-  "Onyx sets three times sharper, slider for the wing distance",
-  "Much smaller file: under 10 MB"
+  "Onyx Crystals in black, white and gold",
+  "Animated Onyx elytra item, gap at the wings closed",
+  "Crosshair turns red when you can hit"
  ]
 }
