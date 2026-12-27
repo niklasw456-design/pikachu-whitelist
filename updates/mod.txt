@@ -1,12 +1,15 @@
-bQ31M7Fc8kp83Bbl1C+ZtJRJl5lGtGePSg1ogbTsGBToAlhbJoYNBCPCMBE6lg155XVb3b0xmppwpVDLpwNPAg==
+ufCJi/abd58HRB1WjcAAZOruBTevWCy3h//Ldc/P75ybd5iq7lpPmub7CQeUZxY363EiBOsLjxDo72KYWhp6Dw==
 {
- "version": "2.57.0",
+ "version": "2.58.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.57.0.jar",
- "size": 9692531,
- "sha256": "bc85e3fd4f2a39c3c8983aa26affa380fd9d17a69f24be72056df4650b99702d",
+ "file": "PikachuMod-2.58.0.jar",
+ "size": 9748755,
+ "sha256": "9f7c914c7192f89dd88ce02b57613700b87cd0ddc8cc53bd6d0b3430caa5aa31",
  "notes": [
-  "New: Custom Onyx wings, pick both colors yourself",
-  "Onyx wings keep their shape and do not close as far"
+  "Dress up your Pikachu: 22 clothes",
+  "New dragon that lands, sleeps and breathes fire",
+  "See the buddies of other players",
+  "Fat slider for your buddy",
+  "Golden Pikachu for Leader"
  ]
 }
