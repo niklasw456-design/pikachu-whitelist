@@ -1,15 +1,18 @@
-ufCJi/abd58HRB1WjcAAZOruBTevWCy3h//Ldc/P75ybd5iq7lpPmub7CQeUZxY363EiBOsLjxDo72KYWhp6Dw==
+2BvDWxRlg0MeYEmHiSdjqAVDyrxFFUxQ5J6+oApYWcE6fDY1jh5WEJGYIrYjuHU4XNhGXhxWxtm15rAPY07HBw==
 {
- "version": "2.58.0",
+ "version": "2.59.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.58.0.jar",
- "size": 9748755,
- "sha256": "9f7c914c7192f89dd88ce02b57613700b87cd0ddc8cc53bd6d0b3430caa5aa31",
+ "file": "PikachuMod-2.59.0.jar",
+ "size": 9801709,
+ "sha256": "7e9b02c70cfe484161864ac6eeedcaa1f17300de8a71e679422b52c433593698",
  "notes": [
-  "Dress up your Pikachu: 22 clothes",
-  "New dragon that lands, sleeps and breathes fire",
-  "See the buddies of other players",
-  "Fat slider for your buddy",
-  "Golden Pikachu for Leader"
+  "Several buddies at once, each with own settings",
+  "Buddies are scared of explosions",
+  "Buddies cheer when you beat a player",
+  "The dragon flies around blocks",
+  "Buddies no longer teleport next to you",
+  "Smoother dragon tail",
+  "Faster shields, elytras and wings",
+  "Texture menus load in the background"
  ]
 }
