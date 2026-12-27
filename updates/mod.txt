@@ -1,12 +1,12 @@
-VDIP55UIF22U4Pp3yqntMa3wz4RDGETshyqCvIArFa1s5KIaMl6+TmSkI//Rxi413mkzxiquIJ3trtLp2sH6CA==
+bQ31M7Fc8kp83Bbl1C+ZtJRJl5lGtGePSg1ogbTsGBToAlhbJoYNBCPCMBE6lg155XVb3b0xmppwpVDLpwNPAg==
 {
- "version": "2.55.0",
+ "version": "2.57.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.55.0.jar",
- "size": 9689254,
- "sha256": "b9b3e237cb98387c181209cc3177a62777acb9792edbe1dd71978fa2554f786f",
+ "file": "PikachuMod-2.57.0.jar",
+ "size": 9692531,
+ "sha256": "bc85e3fd4f2a39c3c8983aa26affa380fd9d17a69f24be72056df4650b99702d",
  "notes": [
-  "Onyx wings: 3D feathers on the top edge",
-  "Onyx elytra and its item can be turned on and off"
+  "New: Custom Onyx wings, pick both colors yourself",
+  "Onyx wings keep their shape and do not close as far"
  ]
 }
