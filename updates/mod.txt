@@ -1,13 +1,13 @@
-/kjTfgmkWgPDPc39iRmD33PNk/W84tTdgX09Vb0Wk6iuqemrFJ8EM0vxvOW67Ub5R9Yp+qphVSrssrmxDg3dDA==
+U58n0LQgsNvEjMBA+V+ty8Lyz6Ga37rQ71lpBJeDEsfew3YhtNPNQnDK4e69+ZTkOj3rWbdXMIwiuomZxXtlBA==
 {
- "version": "2.49.1",
+ "version": "2.50.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.49.1.jar",
- "size": 32276639,
- "sha256": "cfc47734bd3f08b02f4080d4a11274921a77ae1a0a9123bd11a737aec980c108",
+ "file": "PikachuMod-2.50.0.jar",
+ "size": 9651477,
+ "sha256": "e40a6b8965f071bf78d0de78b72fc17c3259781365c773a49f0e6699b7a1793d",
  "notes": [
-  "Onyx Set with codes",
-  "Size slider for all shields",
-  "Totem effect, shared profiles, more FPS"
+  "White and Gold Onyx Set, new Onyx elytra and bandana",
+  "Onyx sets three times sharper, slider for the wing distance",
+  "Much smaller file: under 10 MB"
  ]
 }
