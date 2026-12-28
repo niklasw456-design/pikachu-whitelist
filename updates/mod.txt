@@ -1,18 +1,17 @@
-leotKlNfbZ+l0IbXx7Xqn1IOjYQb+vsEeNiXaLOBSb0iOwNWkf4lV9PtgBPdEilzUzeC01B/A5vf32a/nB+CCw==
+5gL1M2RxHf+DVEqxwAVD2v3vpsJoAfarhJB80odczyHc83nD6TlerUyRoVrhOItkU6ROp86PD7nTMRyvaQCfBQ==
 {
- "version": "2.63.0",
+ "version": "2.64.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.63.0.jar",
- "size": 10244366,
- "sha256": "06666db6df2e7060b141a93dbba2c52d138010401280144188e0fe6b54506043",
+ "file": "PikachuMod-2.64.0.jar",
+ "size": 10270127,
+ "sha256": "6c1df5f05a19a4ea963f5601eb3cc7bfc0cadf9911e41a8e1ebfd83852522e8c",
  "notes": [
-  "New capes, bandanas and shields: Neon and Kitsune",
-  "New ranks: Owner, Tester, VIP and Premium",
-  "PvP tiers behind the name, LT5 up to HT1",
-  "Premium: 3 random cosmetics every week",
-  "Diadem for VIP, green crown for Testers",
-  "Chinese Dragon, Kitsune, Mini Golem, Owl",
-  "Phoenix and a Brown Bear that eats honey",
-  "Striped Scarf in your own colors"
+  "Pet your buddies with a left click",
+  "Right click a dragon: it breathes fire",
+  "Buddies up to 10 blocks away, flyers 10 higher",
+  "All players see buddies at the same block",
+  "Tiers before or behind the name, new icons",
+  "Shadow Claws: turn off sneak and run moves",
+  "The bee no longer flies into the bear"
  ]
 }
