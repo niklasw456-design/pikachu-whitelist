@@ -1,18 +1,18 @@
-2BvDWxRlg0MeYEmHiSdjqAVDyrxFFUxQ5J6+oApYWcE6fDY1jh5WEJGYIrYjuHU4XNhGXhxWxtm15rAPY07HBw==
+uSlEH+T5nQxrrwEZBiv5KX7GUHzS6wdtopA9ni5Hoa1FWIUPYK+5V2wArIh2NaUv9tOCDjs+E3Avfyu6Q+xxDg==
 {
- "version": "2.59.0",
+ "version": "2.60.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.59.0.jar",
- "size": 9801709,
- "sha256": "7e9b02c70cfe484161864ac6eeedcaa1f17300de8a71e679422b52c433593698",
+ "file": "PikachuMod-2.60.0.jar",
+ "size": 10407714,
+ "sha256": "d986f19a1b18c18806bb8408dc80e6cbac95287ab23df7b457880f87ed4d9ce9",
  "notes": [
-  "Several buddies at once, each with own settings",
-  "Buddies are scared of explosions",
-  "Buddies cheer when you beat a player",
-  "The dragon flies around blocks",
-  "Buddies no longer teleport next to you",
-  "Smoother dragon tail",
-  "Faster shields, elytras and wings",
-  "Texture menus load in the background"
+  "Shadow Claws: new wings with your own colors",
+  "3 new animated capes",
+  "2 new bandanas and 2 new shields",
+  "Barbed Wire halo with your own colors",
+  "Cat buddy, up to 5 at once",
+  "Names for all your buddies",
+  "Knives on the Oni shield can be turned off",
+  "Ember Warrior shield removed"
  ]
 }
