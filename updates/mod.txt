@@ -1,18 +1,18 @@
-uSlEH+T5nQxrrwEZBiv5KX7GUHzS6wdtopA9ni5Hoa1FWIUPYK+5V2wArIh2NaUv9tOCDjs+E3Avfyu6Q+xxDg==
+leotKlNfbZ+l0IbXx7Xqn1IOjYQb+vsEeNiXaLOBSb0iOwNWkf4lV9PtgBPdEilzUzeC01B/A5vf32a/nB+CCw==
 {
- "version": "2.60.0",
+ "version": "2.63.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.60.0.jar",
- "size": 10407714,
- "sha256": "d986f19a1b18c18806bb8408dc80e6cbac95287ab23df7b457880f87ed4d9ce9",
+ "file": "PikachuMod-2.63.0.jar",
+ "size": 10244366,
+ "sha256": "06666db6df2e7060b141a93dbba2c52d138010401280144188e0fe6b54506043",
  "notes": [
-  "Shadow Claws: new wings with your own colors",
-  "3 new animated capes",
-  "2 new bandanas and 2 new shields",
-  "Barbed Wire halo with your own colors",
-  "Cat buddy, up to 5 at once",
-  "Names for all your buddies",
-  "Knives on the Oni shield can be turned off",
-  "Ember Warrior shield removed"
+  "New capes, bandanas and shields: Neon and Kitsune",
+  "New ranks: Owner, Tester, VIP and Premium",
+  "PvP tiers behind the name, LT5 up to HT1",
+  "Premium: 3 random cosmetics every week",
+  "Diadem for VIP, green crown for Testers",
+  "Chinese Dragon, Kitsune, Mini Golem, Owl",
+  "Phoenix and a Brown Bear that eats honey",
+  "Striped Scarf in your own colors"
  ]
 }
