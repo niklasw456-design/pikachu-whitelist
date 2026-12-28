@@ -1,17 +1,15 @@
-5gL1M2RxHf+DVEqxwAVD2v3vpsJoAfarhJB80odczyHc83nD6TlerUyRoVrhOItkU6ROp86PD7nTMRyvaQCfBQ==
+9pdfiQv9PSSFWCaY2vjxss7a7c62AOgUjFTELt1IRJ+RzIxHQxcKKukwy6s6MvUZX0qB1SuH0Nt8y68Yur2MDw==
 {
- "version": "2.64.0",
+ "version": "2.65.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.64.0.jar",
- "size": 10270127,
- "sha256": "6c1df5f05a19a4ea963f5601eb3cc7bfc0cadf9911e41a8e1ebfd83852522e8c",
+ "file": "PikachuMod-2.65.0.jar",
+ "size": 10368092,
+ "sha256": "2c206accc11c2d0f0c67c0d8209108574844592f42b6b98ea68d28d12e1aec36",
  "notes": [
-  "Pet your buddies with a left click",
-  "Right click a dragon: it breathes fire",
-  "Buddies up to 10 blocks away, flyers 10 higher",
-  "All players see buddies at the same block",
-  "Tiers before or behind the name, new icons",
-  "Shadow Claws: turn off sneak and run moves",
-  "The bee no longer flies into the bear"
+  "Custom Onyx Cape, Bandana and Shield",
+  "Your own stone and pattern color for every piece",
+  "Same code as the Custom Onyx Wings",
+  "Neon Sign: seven signs flash by",
+  "Crimson Jade: seven kanji flash by"
  ]
 }
