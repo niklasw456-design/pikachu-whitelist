@@ -1,15 +1,14 @@
-9pdfiQv9PSSFWCaY2vjxss7a7c62AOgUjFTELt1IRJ+RzIxHQxcKKukwy6s6MvUZX0qB1SuH0Nt8y68Yur2MDw==
+2L6NcGn+9TJLYl3wwdCi/eSELKnZ5ter8krZoaWe8Xd4QG90C8qcrDxSl2X95K9ORqj7aO2RT03zVIzLLUfpDA==
 {
- "version": "2.65.0",
+ "version": "2.66.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.65.0.jar",
- "size": 10368092,
- "sha256": "2c206accc11c2d0f0c67c0d8209108574844592f42b6b98ea68d28d12e1aec36",
+ "file": "PikachuMod-2.66.0.jar",
+ "size": 10354364,
+ "sha256": "2153c203814a582e4047e1ebdd34572a0497a293ca164c0f85f05bb24d23f5a9",
  "notes": [
-  "Custom Onyx Cape, Bandana and Shield",
-  "Your own stone and pattern color for every piece",
-  "Same code as the Custom Onyx Wings",
-  "Neon Sign: seven signs flash by",
-  "Crimson Jade: seven kanji flash by"
+  "No whitelist: the mod runs for everyone",
+  "All cosmetics are open",
+  "Normal players have the yellow Pikachu icon",
+  "Calmer capes"
  ]
 }
