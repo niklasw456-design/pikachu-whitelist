@@ -1,14 +1,13 @@
-2L6NcGn+9TJLYl3wwdCi/eSELKnZ5ter8krZoaWe8Xd4QG90C8qcrDxSl2X95K9ORqj7aO2RT03zVIzLLUfpDA==
+pTPAIX2toCz2YKGMjn+7cwXzjXUiZ9nFZF6RxCkWva4XEWjGw2u0Je4haq1iap4G0scCHXVQKt4jGrm5/PQvCQ==
 {
- "version": "2.66.0",
+ "version": "2.67.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.66.0.jar",
- "size": 10354364,
- "sha256": "2153c203814a582e4047e1ebdd34572a0497a293ca164c0f85f05bb24d23f5a9",
+ "file": "PikachuMod-2.67.0.jar",
+ "size": 10357742,
+ "sha256": "1c8ba8f24f778f7b03a39b44f83c656688f1c7c7581219ca87f0ce1c8367d4cf",
  "notes": [
-  "No whitelist: the mod runs for everyone",
-  "All cosmetics are open",
-  "Normal players have the yellow Pikachu icon",
-  "Calmer capes"
+  "The mod no longer switches itself off silently",
+  "One crash while loading does not matter any more",
+  "Turn on button if the mod ever is off"
  ]
 }
