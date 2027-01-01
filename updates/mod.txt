@@ -1,13 +1,16 @@
-pTPAIX2toCz2YKGMjn+7cwXzjXUiZ9nFZF6RxCkWva4XEWjGw2u0Je4haq1iap4G0scCHXVQKt4jGrm5/PQvCQ==
+zkK/8JJtl9ew2YGkEkF7cl+6as+wNZTu6BaVnBQPfzwfBCuYQjXgbd4fhoSY+QEMgtFmo0Do4YuaKWWMIn0zAA==
 {
- "version": "2.67.0",
+ "version": "2.68.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.67.0.jar",
- "size": 10357742,
- "sha256": "1c8ba8f24f778f7b03a39b44f83c656688f1c7c7581219ca87f0ce1c8367d4cf",
+ "file": "PikachuMod-2.68.0.jar",
+ "size": 10381301,
+ "sha256": "10d2be401cac6d385180a595fc4887f6b8e10f6f02ba0af281f55b9c699b1801",
  "notes": [
-  "The mod no longer switches itself off silently",
-  "One crash while loading does not matter any more",
-  "Turn on button if the mod ever is off"
+  "Void Set: cape, bandana, halo and shield",
+  "Yin Yang Set: cape, bandana and shield",
+  "Nachtara Set: black with a blue magical shimmer",
+  "All ten are animated and free for everyone",
+  "The name of a color stands next to every color",
+  "Neon Skull Shield: the pink ring is on the rim"
  ]
 }
