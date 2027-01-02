@@ -1,16 +1,17 @@
-zkK/8JJtl9ew2YGkEkF7cl+6as+wNZTu6BaVnBQPfzwfBCuYQjXgbd4fhoSY+QEMgtFmo0Do4YuaKWWMIn0zAA==
+TJFH3I0j/NXIyLX60+SVpC8ljaSqwDuHGN/sbsZ+s1zuVGGHeCEATY1PH1g07x8CEucYLHRfb6L64Kkr8vozAw==
 {
- "version": "2.68.0",
+ "version": "2.69.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.68.0.jar",
- "size": 10381301,
- "sha256": "10d2be401cac6d385180a595fc4887f6b8e10f6f02ba0af281f55b9c699b1801",
+ "file": "PikachuMod-2.69.0.jar",
+ "size": 10481402,
+ "sha256": "046e45ebcf0a2ac4a668d0fc55efa3f6fe9489fbcd03e69577e6942a91fb0d6c",
  "notes": [
-  "Void Set: cape, bandana, halo and shield",
-  "Yin Yang Set: cape, bandana and shield",
-  "Nachtara Set: black with a blue magical shimmer",
-  "All ten are animated and free for everyone",
-  "The name of a color stands next to every color",
-  "Neon Skull Shield: the pink ring is on the rim"
+  "10 new kill effects like Spirit Dragon and Meteor",
+  "9 new totem pop effects",
+  "20 new glints",
+  "5 new hit effects",
+  "7 new styles: Nachtara, Yin Yang, Onyx and more",
+  "Style: new slider for the intensity",
+  "Kill effects now show up with Iris shaders"
  ]
 }
