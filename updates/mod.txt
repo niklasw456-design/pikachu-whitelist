@@ -1,17 +1,18 @@
-TJFH3I0j/NXIyLX60+SVpC8ljaSqwDuHGN/sbsZ+s1zuVGGHeCEATY1PH1g07x8CEucYLHRfb6L64Kkr8vozAw==
+kPisToKONgv/Ut/f8aSnZyIDM0otmfuSA0U984v+DgdlNb3RFZ7C18+Er3PtEgfjbS8cWI+52NfsYLEsrYTWCA==
 {
- "version": "2.69.0",
+ "version": "2.70.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.69.0.jar",
- "size": 10481402,
- "sha256": "046e45ebcf0a2ac4a668d0fc55efa3f6fe9489fbcd03e69577e6942a91fb0d6c",
+ "file": "PikachuMod-2.70.0.jar",
+ "size": 10476981,
+ "sha256": "1dac2022e031ce0c3f316211b8aae2f2e08b0fbaf0f0d4937673c010a8d19b0c",
  "notes": [
-  "10 new kill effects like Spirit Dragon and Meteor",
-  "9 new totem pop effects",
-  "20 new glints",
-  "5 new hit effects",
-  "7 new styles: Nachtara, Yin Yang, Onyx and more",
-  "Style: new slider for the intensity",
-  "Kill effects now show up with Iris shaders"
+  "10 animated special themes in every texture menu",
+  "Special visibility: a slider for the specials",
+  "See-through inventory with the same slider",
+  "Mod users see each other's glint",
+  "Capes and bandanas stay calm at high FPS",
+  "Style menu: Pikachu is on top now",
+  "No more pink HD hotbars",
+  "Fire Resistance no longer breaks the potions"
  ]
 }
