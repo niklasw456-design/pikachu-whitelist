@@ -1,18 +1,18 @@
-kPisToKONgv/Ut/f8aSnZyIDM0otmfuSA0U984v+DgdlNb3RFZ7C18+Er3PtEgfjbS8cWI+52NfsYLEsrYTWCA==
+3isuQuOP44mmPxnJ99fhaZcTfsm2sYsKj9eLsc7TSU/ka079xvT1yz06tVh7rf9etlvPQ4oVpsmVrJTm5K0CAg==
 {
- "version": "2.70.0",
+ "version": "2.71.0",
  "minecraft": "26.2",
- "file": "PikachuMod-2.70.0.jar",
- "size": 10476981,
- "sha256": "1dac2022e031ce0c3f316211b8aae2f2e08b0fbaf0f0d4937673c010a8d19b0c",
+ "file": "PikachuMod-2.71.0.jar",
+ "size": 10457255,
+ "sha256": "e1d21883f57b2c4704e279d1cebd3be957f474ac5a60b97cdc0eace6c704ed73",
  "notes": [
-  "10 animated special themes in every texture menu",
-  "Special visibility: a slider for the specials",
-  "See-through inventory with the same slider",
-  "Mod users see each other's glint",
-  "Capes and bandanas stay calm at high FPS",
-  "Style menu: Pikachu is on top now",
-  "No more pink HD hotbars",
-  "Fire Resistance no longer breaks the potions"
+  "Paint, import and name your own textures",
+  "Eye on every texture: see it in 3D",
+  "New PvP tab: hand, view, hit color, warnings",
+  "Thunder Set: wings, cape, shield, halo, bandana",
+  "Braided bandana in your own colors",
+  "New buddies: Dog, Monkey and Arctic Fox",
+  "All buddies play with each other",
+  "Thunder style for the menus"
  ]
 }
